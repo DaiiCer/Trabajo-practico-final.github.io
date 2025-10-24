@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trabajo Práctico Final - Evento onclick</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <h1>Trabajo Práctico Final</h1>
+    </div>
+    <div class="header-row">
+      <h2 class="subtitle">Evento de likes</h2>
+      <div id="userGreeting" class="user-greeting" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="left">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Buscar..." />
+        <button id="loginBtn" class="btn small">Login</button>
+      </div>
+
+      <div class="cards" id="cards">
+        <!-- Ejemplos iniciales -->
+        <article class="card" data-term="ninja">
+          <div class="card-inner">
+            <div class="thumb"><img src="ninja1.jpg" alt="ninja photo" /></div>
+            <div class="card-content">
+              <h2 class="term">ninja <small class="pos">noun</small></h2>
+              <p class="definition">Cuchau <a href="#">Suma de likes para el ninja negro</a> le gusta el ninjutsu</p>
+              <div class="card-footer">
+                <button class="btn like">Me gusta</button>
+                <div class="likes" data-count="0">0</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-term="ninja2">
+          <div class="card-inner">
+            <div class="thumb"><img src="ninja2.jpg" alt="ninja silhouette" /></div>
+            <div class="card-content">
+              <h2 class="term">ninja <small class="pos">noun</small></h2>
+              <p class="definition">un ninja que fue obligado a ser ninja</p>
+              <div class="card-footer">
+                <button class="btn like">Me gusta</button>
+                <div class="likes" data-count="0">0</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <aside class="right">
+      <div class="panel">
+        <h3>Contador de likes <strong>Tu</strong></h3>
+        <div style="display:flex;gap:8px;flex-direction:column">
+          <button id="addDef" class="btn primary">Agregar miembro</button>
+
+        </div>
+        <hr />
+        <h4>Miembros</h4>
+        <div id="members" class="members-list">
+          <!-- miembros serán añadidos aquí -->
+        </div>
+      </div>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
